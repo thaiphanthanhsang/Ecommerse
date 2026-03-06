@@ -1,0 +1,27 @@
+@use '@styles/mixin.module.scss' as *;
+@use '@styles/variables.module.scss' as *;
+
+.container {
+    background-image: url('https://xstore.b-cdn.net/elementor2/marseille04/wp-content/uploads/sites/2/2022/12/photo-of-man-wearing-white-hoodie-5474310.jpeg');
+    background-repeat: no-repeat;
+    width: calc(100% / 2.02);
+    height: 409px;
+    background-size: cover;
+}
+
+.containerTimer {
+    @include flex_box_custom(center, center, 10px);
+}
+
+.title {
+    color: $four_color;
+    font-size: 35px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.btnBox {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+}

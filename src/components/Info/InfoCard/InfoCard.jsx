@@ -1,5 +1,4 @@
 import styles from '../styles.module.scss';
-import { dataInfo } from '../constants';
 
 function InfoCard({ content, description, src }) {
     const { containerCard, containerContent, title, des } = styles;

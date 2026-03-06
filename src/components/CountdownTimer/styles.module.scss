@@ -1,0 +1,15 @@
+@use '@styles/mixin.module.scss' as *;
+@use '@styles/variables.module.scss' as *;
+
+.box {
+    background-color: $white_color;
+    font-size: 18px;
+    padding: 10px 15px;
+    border-radius: 4px;
+    margin-top: 140px;
+}
+
+.title {
+    font-size: 18px;
+    color: $secondary_color;
+}
